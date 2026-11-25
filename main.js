@@ -20,7 +20,7 @@
   function setOpen(next, restoreFocus = false) {
     open = next && mobile.matches;
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
+    toggle.setAttribute("aria-label", open ? "close menu" : "menu");
     nav.classList.toggle("is-open", open);
     if (open) nav.querySelector("a").focus({ preventScroll: true });
     else if (restoreFocus) toggle.focus({ preventScroll: true });
@@ -72,7 +72,7 @@
 
   var pageTitle = document.title;
   document.addEventListener("visibilitychange", function () {
-    document.title = document.hidden ? "До встречи / ryppo" : pageTitle;
+    document.title = document.hidden ? "ryppo" : pageTitle;
   });
 
   var items = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
